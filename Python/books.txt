@@ -1,0 +1,4 @@
+id|name|author|pages|price|size
+1|Signal and Noise|Nate Silver|400|4000.0|15
+2|Signal and Noise|arvind kejriwal|400|4000.0|15
+
