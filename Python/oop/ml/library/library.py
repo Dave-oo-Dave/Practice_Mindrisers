@@ -422,3 +422,5 @@ app = App(root)
 root.mainloop()
 
 #checking
+#lets start branching now 
+# it allows multiple people to work on the same codebase without conflicts. Each branch can have its own set of changes, and you can merge them back into the main branch when ready.
