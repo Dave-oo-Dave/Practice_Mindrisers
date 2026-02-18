@@ -2,3 +2,5 @@
 import numpy as np
 matrix = np.zeros((4, 4), dtype=int) + 7
 print(matrix)
+
+#use np. full ()
